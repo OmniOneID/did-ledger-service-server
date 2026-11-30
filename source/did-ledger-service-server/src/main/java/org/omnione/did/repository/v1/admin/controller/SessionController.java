@@ -108,7 +108,7 @@ public class SessionController {
         return sessionService.requestPasswordResetOtp(request);
     }
     @ArticleLog(name = "[Admin] OTP Verify for Password reset", description = "OTP verify for Password reset.",
-            targetType = "NAMESPACE", targetId = "#request.loginId", actionType = ActionType.CREATE)
+            targetType = "ADMIN", targetId = "#request.loginId", actionType = ActionType.CREATE)
     @PostMapping(value = "/password-reset/verify-otp")
     @ResponseBody
     public EmptyResDto verifyOtpAndResetPassword(@Valid @RequestBody VerifyOtpAndResetPasswordReqDto request) {

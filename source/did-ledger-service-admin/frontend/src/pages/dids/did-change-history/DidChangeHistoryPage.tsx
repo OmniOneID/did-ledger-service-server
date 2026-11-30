@@ -274,6 +274,15 @@ const DidChangeHistoryPage = (props: Props) => {
                           { value: 'TERMINATED', label: 'Terminated' },
                       ]
                   },
+                  {
+                      field: 'reason',
+                      options: [
+                          { value: 'Register DID Document', label: 'Register DID Document' },
+                          { value: 'update DID Document', label: 'update DID Document' },
+                          { value: 'Update DID Status', label: 'Update DID Status' },
+                          { value: 'Revoked DID Document', label: 'Revoked DID Document' },
+                      ]
+                  },
               ]}
               onSearch={handleSearch}
               onRefresh={getData}

@@ -228,6 +228,14 @@ const AuditApiLogManagementPage = () => {
                       ]
                   },
                   {
+                      field: 'targetType',
+                      options: [
+                          { value: 'ADMIN', label: 'ADMIN' },
+                          { value: 'API_KEY', label: 'API_KEY' },
+                          { value: 'SERVER_CONFIG', label: 'SERVER_CONFIG' },
+                      ]
+                  },
+                  {
                       field: 'result',
                       options: [
                           { value: 'SUCCESS', label: 'SUCCESS' },
