@@ -5,10 +5,14 @@ import CustomToolbar from '../tool-bar/CustomToolbar';
 const EMPTY_CELL_TEXT = '-';
 
 const isEmptyCellValue = (value: unknown) =>
-    value === null || value === undefined || (typeof value === 'string' && value.trim() === '');
+    value === null || value === undefined
+    || (typeof value === 'string' && value.trim() === '')
+    || (Array.isArray(value) && value.length === 0);
 
 // Every list shows "-" for a cell with no data; cells with a value keep the column's own rendering.
+// Columns without a data field, such as button columns, are left as they are.
 const withEmptyCellText = (column: GridColDef): GridColDef => {
+  if (!column.field || column.type === 'actions') return column;
   const renderCell = column.renderCell;
   return {
     ...column,
