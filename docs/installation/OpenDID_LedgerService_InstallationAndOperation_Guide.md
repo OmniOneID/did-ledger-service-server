@@ -947,4 +947,4 @@ The TAS and Issuer servers send the value of the `API_KEY_LSS` item (initial val
 > **Note**
 > - For each calling server's LSS integration settings, such as the Ledger Service server address, refer to that server's installation guide.
 
-[Open DID Installation Guide]: https://github.com/OmniOneID/did-release/blob/develop/release-V2.0.0.0/OpenDID_Installation_Guide-V2.0.0.0_ko.md
+[Open DID Installation Guide]: https://github.com/OmniOneID/did-release/blob/main/release-V3.0.0.0/OpenDID_Installation_Guide-V3.0.0.0.md

@@ -947,4 +947,4 @@ TAS와 Issuer 서버는 각자의 `server_config` 테이블에 있는 `API_KEY_L
 > **참고**
 > - Ledger Service 서버 주소 등 각 호출 서버의 LSS 연동 설정은 해당 서버의 설치 가이드를 참고해 주세요.
 
-[Open DID Installation Guide]: https://github.com/OmniOneID/did-release/blob/develop/release-V2.0.0.0/OpenDID_Installation_Guide-V2.0.0.0_ko.md
+[Open DID Installation Guide]: https://github.com/OmniOneID/did-release/blob/main/release-V3.0.0.0/OpenDID_Installation_Guide-V3.0.0.0_ko.md
