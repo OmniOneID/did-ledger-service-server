@@ -1,3 +1,9 @@
 auth:
   token:
     enable: false
+
+security:
+  jwt:
+    secret: ${ADMIN_JWT_SECRET:opendidAdminJWTsecretPasswordSample}
+    access-ttl-seconds: 1800
+    refresh-ttl-seconds: 1209600
